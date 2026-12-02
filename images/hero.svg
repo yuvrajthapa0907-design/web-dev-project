@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4f46e5"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" rx="32" fill="url(#bg)"/>
+  <circle cx="540" cy="90" r="70" fill="#ffffff" opacity="0.10"/>
+  <circle cx="90" cy="400" r="90" fill="#ffffff" opacity="0.08"/>
+  <!-- laptop -->
+  <rect x="150" y="150" width="340" height="200" rx="14" fill="#1e1b4b"/>
+  <rect x="164" y="164" width="312" height="172" rx="8" fill="#eef2ff"/>
+  <rect x="180" y="182" width="120" height="12" rx="6" fill="#4f46e5"/>
+  <rect x="180" y="206" width="200" height="8" rx="4" fill="#a5b4fc"/>
+  <rect x="180" y="224" width="170" height="8" rx="4" fill="#a5b4fc"/>
+  <rect x="180" y="250" width="130" height="64" rx="8" fill="#c7d2fe"/>
+  <polygon points="228,268 228,296 252,282" fill="#4f46e5"/>
+  <rect x="326" y="250" width="130" height="64" rx="8" fill="#ddd6fe"/>
+  <rect x="338" y="262" width="80" height="8" rx="4" fill="#7c3aed"/>
+  <rect x="338" y="280" width="100" height="8" rx="4" fill="#a78bfa"/>
+  <rect x="338" y="298" width="60" height="8" rx="4" fill="#a78bfa"/>
+  <rect x="110" y="350" width="420" height="20" rx="10" fill="#312e81"/>
+  <!-- graduation cap -->
+  <polygon points="470,70 540,100 470,130 400,100" fill="#facc15"/>
+  <rect x="446" y="112" width="48" height="28" rx="4" fill="#eab308"/>
+  <line x1="540" y1="100" x2="540" y2="140" stroke="#facc15" stroke-width="4"/>
+  <!-- stars -->
+  <polygon points="100,120 106,138 124,138 110,148 115,166 100,155 85,166 90,148 76,138 94,138" fill="#fde68a"/>
+  <polygon points="560,300 564,312 576,312 566,320 570,332 560,324 550,332 554,320 544,312 556,312" fill="#fde68a"/>
+</svg>
