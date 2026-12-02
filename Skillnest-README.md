@@ -74,6 +74,8 @@ All images are lightweight local SVGs, so the site works offline (apart from the
 
 **GitHub Pages (optional):** Settings → Pages → Deploy from branch `main` / root. Add your link here: `https://<your-username>.github.io/<repo-name>/`
 
-## Screenshots (optional)
+## Screenshots
 
-Add `screenshot-desktop.png` and `screenshot-mobile.png` to this folder.
+### Desktop
+
+![Skillnest desktop homepage](screenshot-desktop.webp)
