@@ -6,6 +6,19 @@
 
 Skillnest is a responsive landing page for a fictional online learning platform. It shows course cards, testimonials, pricing plans and a contact form.
 
+## 📌 Project Information
+
+| Field | Details |
+|---|---|
+| **Student Name** | Yuvraj Thapa |
+| **Roll Number** | 2601730215 |
+| **Course** | B.Tech CSE (AI/ML) — Section F |
+| **University** | K.R. Mangalam University, Sohna, Gurugram, Haryana |
+| **Instructor** | Ansari Muddassir |
+| **Assignment** | Web Development I — Lab 5 (Capstone Project) |
+| **Project Theme** | Online Learning Platform |
+| **GitHub Repo** | [github.com/yuvrajthapa0907-design/web-dev-project](https://github.com/yuvrajthapa0907-design/web-dev-project) |
+
 ## Sections implemented
 
 | Section | What it contains |
